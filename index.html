@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBQ PARTY</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <!-- (hidden YouTube player, controlled by the music button) -->
+    <div class="yt-holder">
+        <div id="ytPlayer"></div>
+    </div>
+
+    <!-- MUSIC BUTTON (appears after the envelope is opened) -->
+    <button id="musicButton" class="music-button hidden" aria-label="Toggle music">
+        <span class="music-icon">♫</span>
+        <span id="musicText">MUSIC OFF</span>
+    </button>
+
+
+    <!-- ========== ENVELOPE INTRO ========== -->
+    <section id="intro" class="intro">
+
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+
+        <div class="intro-content">
+
+            <p class="ornament">✧ ♡ ✧</p>
+
+            <p class="small-label">A LITTLE SOMETHING FOR YOU</p>
+
+            <h1 class="intro-title">You're Invited</h1>
+
+            <p class="script">a special invitation awaits</p>
+
+            <div class="envelope" id="envelope">
+
+                <div class="env-back"></div>
+
+                <div class="letter">
+                    <span class="letter-heart">♡</span>
+                    <p class="letter-title">BBQ PARTY</p>
+                    <small>You're invited</small>
+                </div>
+
+                <div class="env-side env-left"></div>
+                <div class="env-side env-right"></div>
+                <div class="env-side env-bottom"></div>
+                <div class="env-flap"></div>
+
+                <div class="seal"></div>
+
+            </div>
+
+            <button id="openButton" class="pink-button">
+                TAP TO OPEN
+            </button>
+
+            <p class="bottom-note">WITH LOVE, JUST FOR YOU</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========== MAIN INVITATION ========== -->
+    <main id="invitation" class="invitation hidden">
+
+        <!-- PAGE 1 : COVER -->
+        <section id="cover" class="page cover">
+
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+
+            <div class="content reveal">
+
+                <p class="ornament">✧ ♡ ✧</p>
+
+                <h1 class="main-title">BBQ PARTY</h1>
+
+                <p class="script">Welcome to our party</p>
+
+                <p class="tagline">Good food. Great company. Unforgettable moments.</p>
+
+                <div class="flourish">— ❦ —</div>
+
+                <h2 class="bold-line">A little gathering,<br>a lot of memories.</h2>
+
+                <p class="small-text">
+                    An evening filled with laughter, delicious bites<br>
+                    and the sweetest company.
+                </p>
+
+                <p class="scroll-hint">SCROLL<br>↓</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 2 : THE OCCASION -->
+        <section id="occasionPage" class="page occasion-page">
+
+            <div class="blob blob-3"></div>
+            <div class="blob blob-7"></div>
+
+            <div class="content reveal">
+
+                <p class="section-label">THE OCCASION</p>
+
+                <h2 class="section-title">Join us in celebrating</h2>
+
+                <p class="occasion-name">Nour</p>
+
+                <p class="occasion-sub">our beautiful, dear Nour's first job</p>
+
+                <div class="flourish">— ❦ —</div>
+
+                <p class="small-text">
+                    Come share the joy of this very special first step<br>
+                    and celebrate her with us.
+                </p>
+
+                <h3 class="occasion-toast">Here's to new beginnings! ♡</h3>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 3 : DATE + CALENDAR -->
+        <section id="datePage" class="page date-page">
+
+            <div class="blob blob-3"></div>
+            <div class="blob blob-4"></div>
+
+            <div class="content reveal">
+
+                <p class="section-label">SAVE THE DATE</p>
+
+                <h2 class="section-title">The party will take place on</h2>
+
+                <div class="date-display">
+                    <span id="dayName" class="day-name">MONDAY</span>
+                    <span class="date-bar"></span>
+                    <span id="dayNumber" class="day-number">21</span>
+                    <span class="date-bar"></span>
+                    <span id="monthName" class="month-name">DECEMBER</span>
+                </div>
+
+                <p id="yearText" class="year-text">2026</p>
+
+                <!-- CALENDAR -->
+                <div class="calendar">
+                    <p id="calendarTitle" class="calendar-title">December 2026</p>
+                    <div class="calendar-weekdays">
+                        <span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span>
+                    </div>
+                    <div id="calendarDays" class="calendar-days"></div>
+                </div>
+
+                <button id="addToCalendar" class="text-link">Add to calendar</button>
+
+                <p class="time-text">Starting at <strong>5:00 PM</strong> </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 4 : GIFT PART -->
+        <section id="giftPage" class="page gift-page">
+
+            <div class="blob blob-5"></div>
+
+            <div class="content reveal">
+
+                <p class="section-label">A LITTLE SURPRISE</p>
+
+                <h2 class="section-title">Gift Part</h2>
+
+                <p class="small-text">Tap the gift to unwrap a little message.</p>
+
+                <div class="gift-stage" id="giftStage">
+
+                    <button id="giftButton" class="gift-box" aria-label="Open the gift">
+
+                        <span class="gb-card">
+                            <small>FOR YOU</small>
+                            <b>♡</b>
+                        </span>
+
+                        <span class="gb-lid">
+                            <span class="gb-bow"></span>
+                        </span>
+
+                        <span class="gb-body"></span>
+
+                    </button>
+
+                </div>
+
+                <p id="giftMessage" class="gift-message">
+                    Your presence is the sweetest gift of all. ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 5 : THANK YOU PART -->
+        <section id="thankPage" class="page thank-page">
+
+            <div class="blob blob-6"></div>
+            <div class="blob blob-7"></div>
+
+            <div class="content reveal">
+
+                <p class="ornament">✿ ♡ ✿</p>
+
+                <h2 class="main-title small">THANK YOU</h2>
+
+                <p class="script">for being part of our evening</p>
+
+                <p class="small-text">
+                    We can't wait to celebrate with you.
+                </p>
+
+                <p class="signature">WITH LOVE ♡</p>
+
+                <button id="closeButton" class="outline-button">
+                    CLOSE INVITATION
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
